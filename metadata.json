@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "A full-stack college administration dashboard for managing student records, academic courses, and enrollment statistics with Express.js and SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
